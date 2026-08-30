@@ -1,0 +1,149 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Global */
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp {
+    background: linear-gradient(135deg, #FFF0F6, #FDF4FF, #F8F5FF);
+}
+
+/* Header */
+.header{
+    background: linear-gradient(90deg,#EC4899,#C026D3);
+    padding:18px;
+    border-radius:18px;
+    text-align:center;
+    margin-bottom:20px;
+    box-shadow:0 6px 18px rgba(236,72,153,.25);
+}
+
+.header h1{
+    color:white;
+    margin:0;
+}
+
+.header p{
+    color:#FDF2F8;
+    margin-top:5px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"]{
+    background:#FCE7F3;
+    border-right:2px solid #F9A8D4;
+}
+
+section[data-testid="stSidebar"] *{
+    color:#831843;
+}
+
+/* Buttons */
+.stButton>button{
+
+    width:100%;
+    border:none;
+    border-radius:12px;
+    padding:10px;
+
+    background:linear-gradient(90deg,#EC4899,#D946EF);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* Download Button */
+.stDownloadButton>button{
+
+    width:100%;
+    border-radius:12px;
+
+}
+
+/* Chat Input */
+[data-testid="stChatInput"]{
+
+    border-radius:15px;
+
+}
+
+/* Chat Container */
+[data-testid="stChatMessage"]{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:1px solid #FBCFE8;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+/* User Bubble */
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]){
+
+    background:#FCE7F3;
+
+}
+
+/* Assistant Bubble */
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarAssistant"]){
+
+    background:#FFFFFF;
+
+}
+
+/* Input Box */
+textarea{
+
+    color:#4B5563 !important;
+
+}
+
+/* Alert */
+[data-testid="stAlert"]{
+
+    border-radius:15px;
+
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#EC4899;
+    border-radius:20px;
+}
+
+/* Horizontal line */
+hr{
+    border:1px solid #FBCFE8;
+}
+
+/* Links */
+a{
+    color:#DB2777;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
